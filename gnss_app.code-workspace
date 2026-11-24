@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../gnss_app"
+		},
+		{
+			"path": "."
+		},
+		{
+			// Own folder so IntelliSense uses the PC stubs, not PlatformIO.
+			"path": "gnss-sim"
+		}
+	],
+	"settings": {}
+}
